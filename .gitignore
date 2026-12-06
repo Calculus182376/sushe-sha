@@ -1,0 +1,19 @@
+﻿# secrets / runtime data
+.env
+.env.*
+!.env.example
+data/
+*.log
+server.out.log
+server.err.log
+node_modules/
+.tmp/
+releases/
+*.tar.gz
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

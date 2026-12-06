@@ -1,0 +1,17 @@
+{
+  "name": "sushe-sha-supervisor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "宿舍杀 · 带监管 AI 的 5 人联机版：内置 AI 的指控先审核再发言",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test-supervisor.js",
+    "test:live": "node test-live.js",
+    "sim": "node sim-engine.js 20000",
+    "log": "node show-supervisor-log.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
